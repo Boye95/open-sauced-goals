@@ -1,39 +1,39 @@
 [
   {
     "full_name": "weave-os/router",
-    "stargazers_count": 6482,
-    "open_issues_count": 502,
-    "forks_count": 335
+    "stargazers_count": 6510,
+    "open_issues_count": 466,
+    "forks_count": 336
   },
   {
     "full_name": "firecrawl/firecrawl",
-    "stargazers_count": 220708,
-    "open_issues_count": 953,
-    "forks_count": 11630
+    "stargazers_count": 221506,
+    "open_issues_count": 1012,
+    "forks_count": 11656
   },
   {
     "full_name": "Olatisunkanmi/claudefiles",
-    "stargazers_count": 8,
-    "open_issues_count": 0,
+    "stargazers_count": 9,
+    "open_issues_count": 1,
     "forks_count": 1
   },
   {
     "full_name": "sailscastshq/boring-stack",
     "stargazers_count": 503,
     "open_issues_count": 7,
-    "forks_count": 24
+    "forks_count": 25
   },
   {
     "full_name": "charlax/professional-programming",
-    "stargazers_count": 51735,
+    "stargazers_count": 51742,
     "open_issues_count": 8,
-    "forks_count": 4029
+    "forks_count": 4030
   },
   {
     "full_name": "tc39/ecma262",
-    "stargazers_count": 15722,
-    "open_issues_count": 524,
-    "forks_count": 1424
+    "stargazers_count": 15721,
+    "open_issues_count": 516,
+    "forks_count": 1423
   },
   {
     "full_name": "tobisupreme/keep-alive-render",
@@ -49,9 +49,9 @@
   },
   {
     "full_name": "timlrx/tailwind-nextjs-starter-blog",
-    "stargazers_count": 10547,
+    "stargazers_count": 10546,
     "open_issues_count": 86,
-    "forks_count": 2588
+    "forks_count": 2586
   },
   {
     "full_name": "Boye95/altcampv1-frontend",
@@ -61,7 +61,7 @@
   },
   {
     "full_name": "you-dont-need/You-Dont-Need-GUI",
-    "stargazers_count": 5921,
+    "stargazers_count": 5922,
     "open_issues_count": 11,
     "forks_count": 242
   },
@@ -117,7 +117,7 @@
     "full_name": "safak/youtube",
     "stargazers_count": 5236,
     "open_issues_count": 135,
-    "forks_count": 5426
+    "forks_count": 5424
   },
   {
     "full_name": "Boye95/boye-portfolio",
@@ -169,14 +169,14 @@
   },
   {
     "full_name": "lydiahallie/javascript-questions",
-    "stargazers_count": 65229,
+    "stargazers_count": 65228,
     "open_issues_count": 56,
-    "forks_count": 9154
+    "forks_count": 9153
   },
   {
     "full_name": "practical-tutorials/project-based-learning",
-    "stargazers_count": 291579,
-    "open_issues_count": 221,
-    "forks_count": 36909
+    "stargazers_count": 291794,
+    "open_issues_count": 222,
+    "forks_count": 36935
   }
 ]
