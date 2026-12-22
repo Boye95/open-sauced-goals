@@ -1,20 +1,20 @@
 [
   {
     "full_name": "weave-os/router",
-    "stargazers_count": 6510,
-    "open_issues_count": 466,
+    "stargazers_count": 6525,
+    "open_issues_count": 484,
     "forks_count": 336
   },
   {
     "full_name": "firecrawl/firecrawl",
-    "stargazers_count": 221506,
-    "open_issues_count": 1012,
-    "forks_count": 11656
+    "stargazers_count": 222851,
+    "open_issues_count": 1047,
+    "forks_count": 11620
   },
   {
     "full_name": "Olatisunkanmi/claudefiles",
     "stargazers_count": 9,
-    "open_issues_count": 1,
+    "open_issues_count": 0,
     "forks_count": 1
   },
   {
@@ -25,15 +25,15 @@
   },
   {
     "full_name": "charlax/professional-programming",
-    "stargazers_count": 51742,
-    "open_issues_count": 8,
-    "forks_count": 4030
+    "stargazers_count": 51741,
+    "open_issues_count": 9,
+    "forks_count": 4029
   },
   {
     "full_name": "tc39/ecma262",
-    "stargazers_count": 15721,
-    "open_issues_count": 516,
-    "forks_count": 1423
+    "stargazers_count": 15719,
+    "open_issues_count": 518,
+    "forks_count": 1424
   },
   {
     "full_name": "tobisupreme/keep-alive-render",
@@ -43,15 +43,15 @@
   },
   {
     "full_name": "malgamves/CommunityWriterPrograms",
-    "stargazers_count": 4215,
+    "stargazers_count": 4216,
     "open_issues_count": 12,
     "forks_count": 747
   },
   {
     "full_name": "timlrx/tailwind-nextjs-starter-blog",
-    "stargazers_count": 10546,
-    "open_issues_count": 86,
-    "forks_count": 2586
+    "stargazers_count": 10545,
+    "open_issues_count": 87,
+    "forks_count": 2584
   },
   {
     "full_name": "Boye95/altcampv1-frontend",
@@ -61,7 +61,7 @@
   },
   {
     "full_name": "you-dont-need/You-Dont-Need-GUI",
-    "stargazers_count": 5922,
+    "stargazers_count": 5923,
     "open_issues_count": 11,
     "forks_count": 242
   },
@@ -81,7 +81,7 @@
     "full_name": "Josee9988/project-template",
     "stargazers_count": 979,
     "open_issues_count": 7,
-    "forks_count": 140
+    "forks_count": 139
   },
   {
     "full_name": "AltCamp/altcampv1-frontend",
@@ -115,9 +115,9 @@
   },
   {
     "full_name": "safak/youtube",
-    "stargazers_count": 5236,
+    "stargazers_count": 5235,
     "open_issues_count": 135,
-    "forks_count": 5424
+    "forks_count": 5422
   },
   {
     "full_name": "Boye95/boye-portfolio",
@@ -169,14 +169,14 @@
   },
   {
     "full_name": "lydiahallie/javascript-questions",
-    "stargazers_count": 65228,
+    "stargazers_count": 65235,
     "open_issues_count": 56,
-    "forks_count": 9153
+    "forks_count": 9149
   },
   {
     "full_name": "practical-tutorials/project-based-learning",
-    "stargazers_count": 291794,
-    "open_issues_count": 222,
-    "forks_count": 36935
+    "stargazers_count": 291995,
+    "open_issues_count": 225,
+    "forks_count": 36952
   }
 ]
